@@ -1,0 +1,27 @@
+# Core LangChain
+langchain
+langchain-community
+langchain-core
+
+# Embeddings
+sentence-transformers
+
+# Vector DB
+faiss-cpu
+
+# PDF Processing
+pdfplumber
+
+# Hybrid Search (Keyword)
+rank_bm25
+
+# LLM (Local)
+ollama
+
+# Utilities
+tqdm
+numpy
+pytesseract
+Pillow
+opencv-python
+camelot-py
